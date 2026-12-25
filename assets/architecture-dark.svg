@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 760" width="680" height="760" role="img" aria-label="Multi-Scale Closed-Loop Architecture (dark)">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#8b949e"/>
+    </marker>
+    <marker id="arrow-loop" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#58a6ff"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="760" rx="12" fill="#0d1117"/>
+
+  <!-- Group 1: Forward Pipeline -->
+  <rect x="104" y="22" width="472" height="368" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="122" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">1. Forward Pipeline</text>
+
+  <rect x="140" y="62" width="400" height="58" rx="8" fill="#21262d" stroke="#8b949e" stroke-width="1.25"/>
+  <text x="340.0" y="86" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Geospatial Source</text>
+  <text x="340.0" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9da7b3">GML / Terrain / Underground Utilities</text>
+  <rect x="140" y="144" width="400" height="58" rx="8" fill="#21262d" stroke="#8b949e" stroke-width="1.25"/>
+  <text x="340.0" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">geobim-ifc-pipeline</text>
+  <text x="340.0" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9da7b3">GIS-to-BIM · CRS · Design Elevation Align</text>
+  <rect x="140" y="226" width="400" height="58" rx="8" fill="#21262d" stroke="#8b949e" stroke-width="1.25"/>
+  <text x="340.0" y="250" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Revit (RVT) &amp; IFC4</text>
+  <text x="340.0" y="270" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9da7b3">Drawing-Aligned Models</text>
+  <rect x="140" y="318" width="400" height="58" rx="8" fill="#21262d" stroke="#8b949e" stroke-width="1.25"/>
+  <text x="340.0" y="342" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">CesiumJS Digital Twin</text>
+  <text x="340.0" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9da7b3">Lightweight 3D Tiles · City &amp; Subsurface to Assets</text>
+
+  <path d="M 340 120 L 340 142" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 340 202 L 340 224" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 340 284 L 340 316" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="306.0" y="288.0" width="68" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="340.0" y="303.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#9da7b3">3D Tiles</text>
+
+  <!-- Group 2: Governance & Repair -->
+  <rect x="104" y="436" width="472" height="300" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="122" y="461" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3">2. Governance &amp; Repair</text>
+
+  <rect x="122" y="476" width="364" height="58" rx="8" fill="#21262d" stroke="#8b949e" stroke-width="1.25"/>
+  <text x="304.0" y="500" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">bim-data-dictionary</text>
+  <text x="304.0" y="520" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9da7b3">Unified Data Schema</text>
+  <rect x="196" y="568" width="364" height="58" rx="8" fill="#21262d" stroke="#8b949e" stroke-width="1.25"/>
+  <text x="378.0" y="592" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Cross-Layer QA</text>
+  <text x="378.0" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9da7b3">Schema, Elevation &amp; Utility Clash Checks</text>
+  <rect x="196" y="660" width="364" height="58" rx="8" fill="#21262d" stroke="#8b949e" stroke-width="1.25"/>
+  <text x="378.0" y="684" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">revit-mcp-bridge</text>
+  <text x="378.0" y="704" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9da7b3">C# Bridge · Offline Rules · Batch Sync</text>
+
+  <!-- Internal arrows inside Group 2 -->
+  <path d="M 304 534 L 304 566" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="262.0" y="539.0" width="84" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="304.0" y="554.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#9da7b3">Parse Rules</text>
+  <path d="M 150 534 L 150 689 L 194 689" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="112.0" y="600.0" width="76" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="150.0" y="615.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#9da7b3">Model Spec</text>
+  <path d="M 378 626 L 378 658" fill="none" stroke="#8b949e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="321.0" y="631.0" width="114" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="378.0" y="646.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#9da7b3">Issues + GlobalId</text>
+
+  <!-- Closed-loop feedback dashed arrows -->
+  <path d="M 540 347 L 616 347 L 616 597 L 562 597" fill="none" stroke="#58a6ff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-loop)"/>
+  <rect x="565.0" y="402.0" width="102" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1"/>
+  <text x="616.0" y="417.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#58a6ff">1. Flag Issues</text>
+  <path d="M 196 700 L 64 700 L 64 255 L 138 255" fill="none" stroke="#58a6ff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-loop)"/>
+  <rect x="7.0" y="402.0" width="114" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1"/>
+  <text x="64.0" y="417.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#58a6ff">2. Fix &amp; Re-Sync</text>
+</svg>
