@@ -20,14 +20,16 @@ I architect **automated GIS-to-BIM pipelines**, **lightweight City-to-Asset Digi
 
 ## Core Focus
 
-- **GIS-to-BIM Dual Pipeline ([`geobim-ifc-pipeline`](https://github.com/FelipWang/geobim-ifc-pipeline))**
+- **GIS-to-BIM Dual Pipeline (`geobim-ifc-pipeline`)**
   - Converts geospatial GML data into structured, georeferenced **IFC and Revit** workflows. Beyond horizontal CRS and geoid transforms, it maps geospatial heights directly to **Revit design/drawing elevations** (rather than stopping at raw geodetic or PBP offsets), ensuring downstream models match real construction drawings while staying synchronized with web 3D ellipsoidal heights.
-- **Multi-Scale & Subsurface Digital Twin ([`geobim-dt-viewer`](https://github.com/FelipWang/geobim-dt-viewer) · [Live Demo](https://felipwang.github.io/geobim-dt-viewer/))**
+- **Multi-Scale & Subsurface Digital Twin (CesiumJS / 3D Tiles)**
   - Combines model lightweighting and tiled streaming to run **city-scale scenes and underground utility networks** alongside **building-level assets** in one unified view. Because underground utilities inherently span from municipal corridors down to site and building tie-ins, the platform preserves exact horizontal positioning, vertical elevation, and queryable attributes across every zoom level.
-- **Unified Schema & Batch Governance ([`bim-data-dictionary`](https://github.com/FelipWang/bim-data-dictionary))**
+- **Unified Schema & Batch Governance (`bim-data-dictionary`)**
   - Standardizes openBIM classification and property architecture in batch across models, ensuring web DT platforms parse both above-ground assets and subsurface utilities cleanly with end-to-end schema consistency.
-- **Closed-Loop AI & Revit Execution ([`revit-mcp-bridge`](https://github.com/FelipWang/revit-mcp-bridge))**
+- **Closed-Loop AI & Revit Execution (`revit-mcp-bridge`)**
   - Uses a C#/.NET localhost bridge, authorization-gated execution guardrails, offline rule engine, and Model Context Protocol (MCP) agents to automate batch standardization and close the loop—pulling schema or spatial QA findings from the DT layer back into Revit via consistent `GlobalId` traceability for controlled updates and re-sync.
+
+*(Reference repositories are currently being prepared and will be linked upon release.)*
 
 ---
 
