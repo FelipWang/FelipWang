@@ -4,7 +4,7 @@
 
 Bridging **GIS and BIM** across scales and depths—from city-wide context and underground utility networks down to individual building assets—without losing coordinate accuracy, design elevation alignment, or data consistency.
 
-I architect **automated GIS-to-BIM pipelines**, **lightweight City-to-Asset Digital Twin workflows**, and **AI-assisted Revit / MCP automation tools** that connect geospatial data, **Revit (RVT)**, **openBIM (IFC4)**, and web 3D platforms into a **closed-loop workflow** under one unified information architecture.
+I architect **automated GIS-to-BIM pipelines**, **lightweight City-to-Asset Digital Twin workflows**, and **AI-assisted Revit / MCP automation tools** that connect geospatial data, **Revit (RVT)**, **openBIM (IFC)**, and web 3D platforms into a **closed-loop workflow** under one unified information architecture.
 
 ---
 
@@ -21,7 +21,7 @@ I architect **automated GIS-to-BIM pipelines**, **lightweight City-to-Asset Digi
 ## Core Focus
 
 - **GIS-to-BIM Dual Pipeline (`geobim-ifc-pipeline`)**
-  - Converts geospatial GML data into structured, georeferenced **IFC4 and Revit** workflows. Beyond horizontal CRS and geoid transforms, it maps geospatial heights directly to **Revit design/drawing elevations** (rather than stopping at raw geodetic or PBP offsets), ensuring downstream models match real construction drawings while staying synchronized with web 3D ellipsoidal heights.
+  - Converts geospatial GML data into structured, georeferenced **IFC and Revit** workflows. Beyond horizontal CRS and geoid transforms, it maps geospatial heights directly to **Revit design/drawing elevations** (rather than stopping at raw geodetic or PBP offsets), ensuring downstream models match real construction drawings while staying synchronized with web 3D ellipsoidal heights.
 - **Multi-Scale & Subsurface Digital Twin (CesiumJS / 3D Tiles)**
   - Combines model lightweighting and tiled streaming to run **city-scale scenes and underground utility networks** alongside **building-level assets** in one unified view. Because underground utilities inherently span from municipal corridors down to site and building tie-ins, the platform preserves exact horizontal positioning, vertical elevation, and queryable attributes across every zoom level.
 - **Unified Schema & Batch Governance (`bim-data-dictionary`)**
@@ -35,6 +35,6 @@ I architect **automated GIS-to-BIM pipelines**, **lightweight City-to-Asset Digi
 
 ## Tech Stack
 
-- **GIS-to-BIM & Digital Twin**: Python · IfcOpenShell · GML / IFC4 · CesiumJS · 3D Tiles · QGIS · CRS & Multi-Datum Elevation Transforms
+- **GIS-to-BIM & Digital Twin**: Python · IfcOpenShell · GML / IFC · CesiumJS · 3D Tiles · QGIS · CRS & Multi-Datum Elevation Transforms
 - **Authoring & Batch Automation**: Autodesk Revit API · C# / .NET · Model Context Protocol (MCP)
 - **Standards & Engineering**: ISO 19650 · openBIM JSON Schema · Headless QA · GitHub Actions
